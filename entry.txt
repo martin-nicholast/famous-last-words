@@ -1,0 +1,1 @@
+The migration renames user_id to id at 4:55 p.m. — the rollback is in my head, and I tested it once, on my laptop, in March.
